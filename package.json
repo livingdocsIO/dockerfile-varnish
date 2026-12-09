@@ -11,7 +11,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/upfrontIO/dockerfile-varnish.git"
+    "url": "git+https://github.com/livingdocsIO/dockerfile-varnish.git"
   },
   "author": "",
   "license": "ISC",
